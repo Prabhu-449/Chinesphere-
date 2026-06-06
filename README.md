@@ -1,96 +1,28 @@
-#🎬 CineSphere – Movie Discovery & Recommendation Platform
-Discover movies you'll love. Track what you've watched. Never run out of things to watch.
+# CineSphere
 
-CineSphere is a full-stack personalized movie discovery platform built with React.js, Firebase, and the TMDB API. It delivers smart genre-based recommendations, age-filtered browsing, and a personal Movie Diary — all synced in real time across sessions.
+A personalized movie discovery and recommendation platform.
 
-🚀 Features
-🎯 Smart Recommendations — Genre-preference matching improves relevance by 20–25% compared to generic browsing
-🎬 20,000+ Movie Records — Sourced and processed via the TMDB API covering content across major streaming platforms
-📓 Movie Diary — Personal watchlist to save, track, and organize movies
-🔍 Dynamic Search — Instant search with filters by genre, age rating, and popularity
-🔒 Secure Auth — Firebase Authentication for safe login and persistent profiles
-⚡ Real-time Sync — Firebase Realtime Database keeps watchlists and preferences updated across devices
-📱 Responsive UI — Clean, mobile-friendly design built with Tailwind CSS
-🛠️ Tech Stack
-Layer	Technology
-Frontend	React.js, Tailwind CSS, JavaScript
-Backend / DB	Firebase Realtime Database
-Auth	Firebase Authentication
-Movie Data	TMDB API
-Hosting	(Local / add your host here)
-📁 Project Structure
-CineSphere/
-├── public/
-├── src/
-│   ├── components/        # Reusable UI components
-│   │   ├── Navbar.jsx
-│   │   ├── MovieCard.jsx
-│   │   ├── RecommendationEngine.jsx
-│   │   └── MovieDiary.jsx
-│   ├── pages/             # Route-level pages
-│   │   ├── Home.jsx
-│   │   ├── Login.jsx
-│   │   └── Profile.jsx
-│   ├── firebase/          # Firebase config & helpers
-│   │   └── config.js
-│   ├── utils/             # Data processing & filtering logic
-│   └── App.jsx
-├── .env                   # API keys (not committed)
-├── package.json
-└── README.md
-⚙️ Getting Started
-Prerequisites
-Node.js v18+
-npm or yarn
-A free TMDB API key
-A Firebase project
-Installation
-# 1. Clone the repository
-git clone https://github.com/Prabhu-449/cinesphere.git
-cd cinesphere
+## Features
 
-# 2. Install dependencies
-npm install
+- **Smart Recommendations**: Tailored suggestions based on your favorite genres.
+- **Movie Diary**: Track what you want to watch and what you've seen.
+- **Search & Filter**: Find movies and filter by age appropriateness.
+- **Firebase Integration**: Real-time sync of your watchlist and profile.
 
-# 3. Set up environment variables
-cp .env.example .env
-Environment Variables
-Create a .env file in the root directory:
+## Getting Started
 
-REACT_APP_TMDB_API_KEY=your_tmdb_api_key_here
-REACT_APP_FIREBASE_API_KEY=your_firebase_api_key
-REACT_APP_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
-REACT_APP_FIREBASE_DATABASE_URL=https://your_project.firebaseio.com
-REACT_APP_FIREBASE_PROJECT_ID=your_project_id
-Run Locally
-npm start
-Open http://localhost:3000 in your browser.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-📸 Screenshots
-(Add screenshots of your Home page, Movie Diary, and Recommendation view here)
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-Home Page	Movie Diary	Recommendations
-home	diary	recs
-🧠 How the Recommendation Engine Works
-User sets genre preferences on signup / profile
-CineSphere fetches movies from TMDB matching those genres
-Each movie is scored using genre-preference weights
-Age-based filters are applied to ensure appropriate content
-Top-scored movies are ranked and displayed as personalized picks
-This approach improved recommendation relevance by 20–25% over random genre browsing in internal testing.
+3. Open your browser and navigate to the address shown in the terminal (usually `http://localhost:5173`).
 
-🔮 Future Improvements
- Mood-based filtering ("I want something funny and short")
- Social watchlists — share your Movie Diary with friends
- Streaming availability badges (which platform to watch on)
- AI-powered synopsis summaries using NLP
-👨‍💻 Author
-Prabhu Sankar
+## Firebase Setup
 
-📧 pprabhushankar22@gmail.com
-💼 LinkedIn
-🐙 GitHub
-📄 License
-This project is open source and available under the MIT License.
-
-⭐ If you found this project interesting, consider giving it a star!
+This app expects `__firebase_config` and `__app_id` to be defined globally. If you are running locally, you can replace the Firebase configuration section in `src/App.jsx` with your own config object.
